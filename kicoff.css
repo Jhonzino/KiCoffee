@@ -1,0 +1,294 @@
+:root {
+    --cor-header: #d6ab5b;
+    --cor-footer: #38251d;
+
+    --cor-cta-bg: #5e3b2c;
+    --cor-cta-bg-hover: #e9ded6;
+
+    --cor-cta-texto: #e9ded6;
+    --cor-cta-texto-hover: #5e3b2c;
+
+    --cor-texto: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 15px 4%;
+
+    background: linear-gradient(
+        90deg,
+        #d6a66b,
+        #b98b59,
+        #8f6847
+    );
+}
+
+.logo img {
+    width: 270px;
+    max-width: 100%;
+    display: block;
+    cursor: pointer;
+}
+
+.botoes-menu ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 12px;
+}
+
+.botoes-menu a {
+    display: block;
+
+    padding: 12px 28px;
+
+    border: 3px solid var(--cor-cta-texto);
+    border-radius: 30px;
+
+    color: var(--cor-cta-texto);
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: 0.3s;
+
+}
+
+.botoes-menu a:hover {
+    background: var(--cor-cta-bg-hover);
+    color: var(--cor-cta-texto-hover);
+}
+
+.navegacao {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.pesquisa {
+    display: flex;
+    align-items: center;
+
+    width: 230px;
+    height: 50px;
+
+    padding: 0 15px;
+
+    background-color: var(--cor-cta-texto);
+    border-radius: 30px;
+}
+
+.pesquisa input {
+    width: 100%;
+    border: none;
+    outline: none;
+
+    background: transparent;
+    color: var(--cor-cta-bg);
+
+    font-size: 15px;
+}
+
+.icone-pesquisa {
+    font-size: 25px;
+    color: #38251d;
+    margin-right: 8px;
+}
+
+.hero {
+    flex: 1;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 60px 8%;
+    gap: 30px;
+
+    background-image:
+        linear-gradient(
+            135deg,
+            rgba(29, 29, 29, 0.65),
+            rgba(31, 31, 31, 0.45)
+        ),
+        url("../Imagens/kicoffee-bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: var(--cor-texto);
+}
+
+.hero-conteudo {
+    max-width: 550px;
+}
+
+.hero-conteudo h1 {
+    font-size: clamp(30px, 3vw, 46px);
+    line-height: 1.3;
+    margin-bottom: 24px;
+}
+
+.hero-conteudo p {
+    font-size: 22px;
+    line-height: 1.5;
+    margin-bottom: 40px;
+}
+
+.cta-button {
+    display: inline-block;
+
+    padding: 14px 55px;
+
+    background: var(--cor-cta-bg);
+    color: var(--cor-cta-texto);
+
+    border-radius: 30px;
+
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+
+    transition: 0.3s;
+}
+
+.cta-button:hover {
+    background: var(--cor-cta-bg-hover);
+    color: var(--cor-cta-texto-hover);
+}
+
+.hero-imagem {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-imagem img {
+    width: 100%;
+    max-width: 570px;
+    height: auto;
+    object-fit: contain;
+}
+
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 25px 4%;
+
+    background: var(--cor-footer);
+    color: white;
+}
+
+.footer h2 {
+    font-size: 18px;
+}
+
+.botoes-footer ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.botoes-footer {
+    color: white;
+    font-size: 14px;
+}
+
+.feedback {
+    font-weight: bold;
+}
+
+.termos {
+    color: var(--cor-header);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.botoes-footer a:hover {
+    text-decoration: underline;
+}
+
+.link-feedback {
+    text-decoration: none;
+    color: var(--cor-header);
+}
+
+@media (max-width: 768px) {
+
+    .header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navegacao {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .pesquisa {
+        width: min(100%, 350px);
+    }
+
+    .logo img {
+        width: 240px;
+    }
+
+    .botoes-menu ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .botoes-menu a {
+        padding: 10px 16px;
+        font-size: 13px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 55px 7%;
+        gap: 40px;
+    }
+
+    .hero-conteudo p {
+        font-size: 18px;
+    }
+
+    .hero-imagem img {
+        max-width: 400px;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .botoes-footer ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
